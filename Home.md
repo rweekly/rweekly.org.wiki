@@ -4,9 +4,13 @@ The draft post is in https://github.com/rweekly/rweekly.org/blob/gh-pages/draft.
 
 Put new updates to the draft post.
 
+## Freeze
+
+The draft post will be frozen on Sunday according to GMT+00:00, and the new items will be added to a new draft post. Editors of R Weekly can read and find bugs in the frozen post, which will be release on the next day.
+
 ## Release
 
-Release the draft post as weekly update every Monday according to Greenwich Mean Time GMT+00:00.
+Release the frozen post as weekly update every Monday according to GMT+00:00.
 
 ## Images
 
