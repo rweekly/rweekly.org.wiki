@@ -10,7 +10,7 @@ The draft post will be frozen on Sunday according to GMT+00:00, and the new item
 
 ## Release
 
-Release the frozen post as weekly update every Monday according to GMT+00:00.
+Use https://validator.w3.org/checklink to check dead links. Release the frozen post as weekly update every Monday according to GMT+00:00.
 
 ## Images
 
