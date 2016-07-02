@@ -17,3 +17,11 @@ Use https://validator.w3.org/checklink to check dead links. Release the frozen p
 RWeekly always use HTTPS. To fix mixed content warning for images that are using HTTP, ask the copyright holder of the image for permission and put an copy of the image in rweekly/image repo. Use [RawGit](https://rawgit.com/) as CDN of this images.
 
 Or do not use that image.
+
+## Highlight
+
++ Each weekly contains at most 3 highlight posts. When there are special events, eg. UseR!, we can have more highlight posts.
++ Members of the R Weekly will vote for at most three posts on the R Weekly Slack channel every Saturday. If you do not want to recommend any post, you can skip the vote.
++ There is a handy shiny widget [rweekly/rweekly-highlights](https://github.com/rweekly/rweekly-highlights) to generate poll for Slack.
+
+If you want to be an R Weekly organization member, please take the [survey](https://docs.google.com/forms/d/1WdCjXvWJ1tDSlZNJAroGWCWcqqDjRMAF2VNnZCfn14g/viewform).
