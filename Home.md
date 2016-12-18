@@ -2,7 +2,15 @@
 
 The draft post is in https://github.com/rweekly/rweekly.org/blob/gh-pages/draft.md
 
-Put new updates to the draft post.
+Put new updates to the draft post. 
+
+Separate each item with a blank line. This layout will have a better view on most RSS readers.
+
+```
++ [item one](link) - text
+
++ [item two](link) - text
+```
 
 ## Freeze
 
