@@ -33,3 +33,9 @@ Or do not use that image.
 + There is a handy shiny widget [rweekly/rweekly-highlights](https://github.com/rweekly/rweekly-highlights) to generate poll for Slack.
 
 If you want to be an R Weekly organization member, please take the [survey](https://docs.google.com/forms/d/1WdCjXvWJ1tDSlZNJAroGWCWcqqDjRMAF2VNnZCfn14g/viewform).
+
+## Membership
+
+A member will receive a notice about his/her inactive status for two months in the organization. A member will leave R Weekly organization if the inactive status passes 75 days. 
+
+Activities including GitHub, Slack, Google Group, and official Twitter account management.
