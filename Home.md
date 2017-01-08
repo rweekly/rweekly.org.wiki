@@ -39,3 +39,56 @@ If you want to be an R Weekly organization member, please take the [survey](http
 A member will receive a notice about his/her inactive status for two months in the organization. A member will leave R Weekly organization if the inactive status passes 75 days. 
 
 Activities including GitHub, Slack, Google Group, and official Twitter account management.
+
+## Section
+
+#### Tutorials
+
+R tutorials and introdution for tools and packages.
+
+#### Insights
+
+Comments about somethings about R.
+
+#### R in Real World
+
+Posts use R to analyse real world datasets.
+
+#### R in Organiztion
+
+R use cases in certian organization. Products and events of certian organization or other soft sell advertising posts.
+
+#### R in Academia
+
+R use cases in Academia
+
+#### International R
+
+Non-English posts
+
+#### Videos and Podcasts
+
+Videos and Podcasts about R
+
+#### Resources
+
+Long posts, websites, books, slides, list, cheatsheets, and other learning resources.
+
+#### Jobs
+
+R Jobs
+
+#### New Packages and Tools
+
+About new packages and tools that are created or published within 2 weeks.
+
+#### New Releases
+
+New releases of tools and packages for R
+
+#### Upcoming Events
+
+Big events for upcoming month. Generally at most three links, because this section repeat every issues. If there are some big interesting events, we can also add more than three links.
+
+Events can also be in Call for Participation section.
+
