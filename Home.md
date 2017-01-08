@@ -44,19 +44,19 @@ Activities including GitHub, Slack, Google Group, and official Twitter account m
 
 #### Tutorials
 
-R tutorials and introdution for tools and packages.
+R tutorials and introduction to tools and packages.
 
 #### Insights
 
-Comments about somethings about R.
+Comments about some things related to R.
 
 #### R in Real World
 
-Posts use R to analyse real world datasets.
+Posts use R to analyze real-world datasets.
 
 #### R in Organiztion
 
-R use cases in certian organization. Products and events of certian organization or other soft sell advertising posts.
+R use cases in a certain organization. Products and events of a certain organization or other soft sell advertising posts.
 
 #### R in Academia
 
@@ -72,7 +72,7 @@ Videos and Podcasts about R
 
 #### Resources
 
-Long posts, websites, books, slides, list, cheatsheets, and other learning resources.
+Long posts, websites, books, slides, list, cheat sheets, and other learning resources.
 
 #### Jobs
 
@@ -88,7 +88,7 @@ New releases of tools and packages for R
 
 #### Upcoming Events
 
-Big events for upcoming month. Generally at most three links, because this section repeat every issues. If there are some big interesting events, we can also add more than three links.
+At most three links about big events for the upcoming months. This section repeats every issue. If there are some big interesting events, we can also add more than three links.
 
 Events can also be in Call for Participation section.
 
