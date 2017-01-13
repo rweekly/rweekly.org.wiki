@@ -6,6 +6,8 @@ Put new updates to the draft post.
 
 Separate each item with a blank line. This layout will have a better view on most RSS readers.
 
+Doing is better than talking. If you find a bug which is easy to fix, just click the edit button.
+
 ```
 + [item one](link) - text
 
