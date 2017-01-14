@@ -42,31 +42,33 @@ A member will receive a notice about his/her inactive status for two months in t
 
 Activities including GitHub, Slack, Google Group, and official Twitter account management.
 
+In order to post more relevant content under each section, members/contributors are requested to follow the below rules to post content. Thank you! 
+
 ## Section
 
 #### Tutorials
 
-R tutorials and introduction to tools and packages.
+Please post R tutorials for how to do certain analysis or use certain packages and tools (usually code is embedded)
 
 #### Insights
 
-Comments about some things related to R.
+Please post articles that talks about R and data science in general(usually no code embedded)
 
 #### R in Real World
 
-Posts use R to analyze real-world datasets.
+Please post analyses that use R to analyze real-world data sets
 
-#### R in Organiztion
+#### R in Organization
 
-R use cases in a certain organization. Products and events of a certain organization or other soft sell advertising posts.
+Please post R use cases/events that showcase how organizations are utilizing or integrating to R
 
 #### R in Academia
 
-R use cases in Academia
+Please post R use cases that showcase how Academia is utilizing R
 
 #### International R
 
-Non-English posts
+Please post Non-English R related content
 
 #### Videos and Podcasts
 
@@ -74,23 +76,27 @@ Videos and Podcasts about R
 
 #### Resources
 
-Long posts, websites, books, slides, list, cheat sheets, and other learning resources.
+Please post long posts, websites, books, slides, list, cheat sheets, or other learning resources in general that are more officially aggregated as a guide material
 
 #### Jobs
 
-R Jobs
+Please post R Jobs
 
 #### New Packages and Tools
 
-About new packages and tools that are created or published within 2 weeks.
+Please post new packages and tools that are created or published in the past 2 weeks.
 
 #### New Releases
 
-New releases of tools and packages for R
+Please post new releases of tools and packages for R
+
+#### Call for Participation
+
+Please post new R groups, communities or competitions here. 
 
 #### Upcoming Events
 
-At most three links about big events for the upcoming months. This section repeats every issue. If there are some big interesting events, we can also add more than three links.
+Please post at most three links about big events for the upcoming months. This section repeats every issue. If there are some big interesting events, we can also add more than three links.
 
 Events can also be in Call for Participation section.
 
