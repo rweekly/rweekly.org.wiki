@@ -48,7 +48,7 @@ In order to post more relevant content under each section, members/contributors 
 
 #### Tutorials
 
-Please post R tutorials for how to do certain analysis or use certain packages and tools (usually code is embedded)
+Please post R tutorials for how to use certain packages and tools (usually code is embedded)
 
 #### Insights
 
