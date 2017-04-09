@@ -1,3 +1,14 @@
+## Some Links
+
+Join: https://docs.google.com/forms/d/1WdCjXvWJ1tDSlZNJAroGWCWcqqDjRMAF2VNnZCfn14g/viewform
+
+GitLab: https://gitlab.com/groups/rweekly
+
+rweekly-highlights: https://github.com/rweekly/rweekly-highlights
+
+Validator: https://validator.w3.org/checklink
+
+
 ## Update
 
 The draft post is in https://github.com/rweekly/rweekly.org/blob/gh-pages/draft.md
