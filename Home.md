@@ -4,7 +4,7 @@ Join: https://docs.google.com/forms/d/1WdCjXvWJ1tDSlZNJAroGWCWcqqDjRMAF2VNnZCfn1
 
 GitLab: https://gitlab.com/groups/rweekly
 
-RSS: https://rssadmin.rweekly.org
+Admin: https://rssadmin.rweekly.org
 
 Slack: https://rweekly.slack.com
 
