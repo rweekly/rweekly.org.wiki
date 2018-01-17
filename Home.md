@@ -30,7 +30,7 @@ Doing is better than talking. If you find a bug which is easy to fix, just click
 
 For CRAN packages
 
-+ <img src="https://link.rweekly.org/c" width='23' /> [pkg name](link) - text 
++ <img src="https://link.rweekly.org/c" width='20' /> [pkg name](link) - text 
 
 For Bioconductor packages
 
