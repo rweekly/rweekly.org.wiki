@@ -27,6 +27,18 @@ Doing is better than talking. If you find a bug which is easy to fix, just click
 + [item one](link) - text
 
 + [item two](link) - text
+
+For CRAN packages
+
++ <img src="https://link.rweekly.org/c" width='23' /> [pkg name](link) - text 
+
+For Bioconductor packages
+
++ <img src="https://link.rweekly.org/b" width='50' /> [pkg name](link) - text 
+
+For GitHub only packages
+
++ <img src="https://link.rweekly.org/g" width='20' /> [pkg name](link) - text 
 ```
 
 ## Freeze
