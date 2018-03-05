@@ -57,6 +57,7 @@ Or do not use that image.
 
 + Each weekly contains at most 3 highlight posts. When there are special events, eg. UseR!, we can have more highlight posts.
 + Members of the R Weekly will vote for at most three posts on the R Weekly Slack channel every Saturday. If you do not want to recommend any post, you can skip the vote.
++ If any member rejects a link in the poll, we will remove it from the poll.
 + There is a handy shiny widget [rweekly/rweekly-highlights](https://github.com/rweekly/rweekly-highlights) to generate poll for Slack.
 
 If you want to be an R Weekly organization member, please take the [survey](https://docs.google.com/forms/d/1WdCjXvWJ1tDSlZNJAroGWCWcqqDjRMAF2VNnZCfn14g/viewform).
