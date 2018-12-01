@@ -112,7 +112,7 @@ Please post R Jobs
 
 Please post new packages and tools that are created or published in the past 2 weeks.
 
-#### New Releases
+#### Updated Packages
 
 Please post new releases of tools and packages for R
 
