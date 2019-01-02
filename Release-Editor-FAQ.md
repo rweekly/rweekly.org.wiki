@@ -1,8 +1,8 @@
 ## Tasks
 
-+ Aggregate an draft from R Weekly Live, Slack #links-api channel posts, Twitter, Reddit, and other sources on Saturday
-+ Post a highlight poll to Slack on Saturday
-+ Release a new issue on Monday
++ Aggregate an draft from GitHub PRs, R Weekly Live, Slack #links-api channel posts, Twitter, Reddit, and other sources on Saturday or Friday.
++ Post a highlight poll to Slack on Saturday or Friday.
++ Release a new issue on Monday.
 
 
 ## Related Tools
