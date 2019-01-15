@@ -33,16 +33,16 @@ Just change `YYYY-NN TITLE`
 #### Release a new draft 
 
 - copy and paste this template into the draft. Change the references (date and number of the release)
-
+- or copy and rename [for-editor-only-draft.txt](https://github.com/rweekly/rweekly.org/blob/gh-pages/for-editor-only-draft.txt) to draft.md 
 ```
 ---
 layout: draft
-title: R Weekly 2019-03
+title: R Weekly 2019-00
 description: Draft of the R Weekly
 image: https://rweekly.org/public/facebook.png
 ---
 
-Release Date: 2019-01-21
+Release Date: 2019-00-00
 
 ###  Highlight
 
