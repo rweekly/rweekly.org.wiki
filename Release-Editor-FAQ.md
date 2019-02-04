@@ -4,19 +4,30 @@
 
 #### Step 1: aggregate links to draft
 
-+ Create a draft with links gathered from GitHub PRs, R Weekly Live, Slack #links-api channel posts, Twitter, Reddit, and other sources
++ Create a draft with links gathered from GitHub PRs, R Weekly Live (see **@rbot** notes below), Slack #links-api channel posts, Twitter, Reddit, and other sources
 
-> on Saturday or Friday.
+> This can be done on Friday or early on Saturday.
 
 #### Step 2: highlight
 
-+ Post a highlight poll the #highlight Slack channel using the shiny app at https://github.com/rweekly/rweekly-highlights (you choose the 10 links for the poll).
++ Post a highlight poll in the #highlight Slack channel using the shiny app at https://github.com/rweekly/rweekly-highlights (you choose the 10 links for the poll).
 
-> on Saturday or Friday.
+> This can be done on Friday or early on Saturday.
 
-#### Step 3: realease 
+#### Step 3: add images
 
-+ Release a new issue on Monday, by creating a new article in `_posts`. 
++ Pick a few images from some of the articles to include in the newsletter, and add a copy of these to the [RWeekly Image](https://github.com/rweekly/image) repo (this is done to avoid bloating the size of the main repo).
++ Link to the images using **https** and the https://raw.githubusercontent.com domain
+
+e.g. `![Connecting Arduino Chips with R](https://raw.githubusercontent.com/rweekly/image/master/2019/ar_plotter.png)`
++ Images should have a maximum width of 800px
+
+> This step is less time sensitive so can be done immediately after step 1 & 2, or at later stage before release
+
+#### Step 4: release 
+
++ Release a new issue on Monday, by creating a new article in `_posts`.
++ Add the featured articles/links (based on the voting outcome) to the top **Highlight** section (this means that featured articles will appear twice - both in the highlight section and in whichever category they fall into).
 
 This post should be name `YYYY-MM-DD-YYYY-NN` where the three first are the date, the second part being the ID of the release (year + number of the release). The header should be
 
