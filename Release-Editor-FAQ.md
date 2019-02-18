@@ -10,7 +10,7 @@
 
 #### Step 2: highlight
 
-+ Post a highlight poll in the #highlight Slack channel using the shiny app at https://github.com/rweekly/rweekly-highlights (you choose the 10 links for the poll).
++ Post a highlight poll in the #highlight Slack channel using the shiny app at https://github.com/rweekly/rweekly.highlights (you choose the 10 links for the poll).
 
 > This can be done on Friday or early on Saturday.
 
@@ -49,7 +49,7 @@ __Be careful to migrate "upcoming event" to the new draft__ (if still in the tim
 
 ## Related Tools
 
-### Generate Links from R Weekly Live
+### 1. Generate Links from R Weekly Live
 
 talk to @rbot
 
@@ -59,17 +59,17 @@ help
 live-range-md 2018-12-22 2018-12-31
 ```
 
-### Generate R Weekly Highlights Poll
+### 2. Generate R Weekly Highlights Poll
 
 https://github.com/rweekly/rweekly.highlights
 
-### About Images
+### 3. About Images
 
 R Weekly always uses HTTPS. To fix mixed content warning for images that are using HTTP, ask the copyright holder of the image for permission and put an copy of the image in [rweekly/image](https://github.com/rweekly/image) repo. 
 
 If an image is very big, please consider using `https://cdn.jsdelivr.net/gh/rweekly/image/.....`. For example,  `https://cdn.jsdelivr.net/gh/rweekly/image/2019/ggplot2-flipbook.gif`
 
-### Update Website Cache
+### 4. Update Website Cache
 
 Talk to rbot, use direct message or @rbot in the channel
 
