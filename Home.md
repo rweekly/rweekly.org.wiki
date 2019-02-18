@@ -45,20 +45,14 @@ Don't put images in the main repo, and this rule will keep the main repo size sm
 
 R Weekly always uses HTTPS. To fix mixed content warning for images that are using HTTP, ask the copyright holder of the image for permission and put an copy of the image in [rweekly/image](https://github.com/rweekly/image) repo. 
 
-**Don't Use [RawGit](https://rawgit.com/) as CDN.** 
-
-RawGit will no longer cache images. See https://twitter.com/rawgit/status/836744103190638592 . 
-
-For new images that will show in R Weekly issues, it is recommended to use https://raw.githubusercontent.com/ domain. And **R Weekly Live** only accepts https://raw.githubusercontent.com/ domain images.
-
-Or do not use that image.
+If an image is very big, please consider using `https://cdn.jsdelivr.net/gh/rweekly/image/.....`. For example,  `https://cdn.jsdelivr.net/gh/rweekly/image/2019/ggplot2-flipbook.gif`
 
 ## Highlight
 
 + Each weekly contains at most 3 highlight posts. When there are special events, eg. UseR!, we can have more highlight posts.
 + Members of the R Weekly will vote for at most three posts on the R Weekly Slack channel every Saturday. If you do not want to recommend any post, you can skip the vote.
 + If any member rejects a link in the poll, we will remove it from the poll.
-+ There is a handy shiny widget [rweekly/rweekly-highlights](https://github.com/rweekly/rweekly-highlights) to generate poll for Slack.
++ There is a handy shiny widget [rweekly/rweekly.highlights](https://github.com/rweekly/rweekly.highlights) to generate poll for Slack.
 
 If you want to be an R Weekly organization member, please take the [survey](https://docs.google.com/forms/d/1WdCjXvWJ1tDSlZNJAroGWCWcqqDjRMAF2VNnZCfn14g/viewform).
 
