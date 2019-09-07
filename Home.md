@@ -12,6 +12,7 @@ rweekly-highlights: https://github.com/rweekly/rweekly-highlights
 
 Validator: https://validator.w3.org/checklink
 
+GitHub Weekly Trending: [Link](https://github.com/trending/r?since=weekly) & [Diff](https://github.com/vitalets/github-trending-repos/issues/39#issuecomment-528687972)
 
 ## Update
 
