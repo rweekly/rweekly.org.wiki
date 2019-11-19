@@ -22,7 +22,7 @@
 e.g. `![Connecting Arduino Chips with R](https://raw.githubusercontent.com/rweekly/image/master/2019/ar_plotter.png)`
 + Images should have a maximum width of 800px
 
-> This step is less time sensitive so can be done immediately after step 1 & 2, or at later stage before release
+> This step is less time sensitive so can be done immediately after step 1 & 2, or at a later stage before release
 
 #### Step 4: release 
 
@@ -59,21 +59,25 @@ help
 live-range-md 2018-12-22 2018-12-31
 ```
 
-### 2. Generate R Weekly Highlights Poll
+### 2. Determine which CRAN packages are new and which are updated
+
+With [this script](https://github.com/rweekly/rweekly.org/blob/gh-pages/scripts/process_versions.R) sourced you can highlight a set of items including CRAN links then run `process_versions()` in an RStudio console to assess which items are new to CRAN (only have one version) or have been updated (have more than one version). The result is printed to the console and can be copied back to the appropriate section. Links in the original copied text will not be removed.
+
+### 3. Generate R Weekly Highlights Poll
 
 https://github.com/rweekly/rweekly.highlights
 
-### 3. About Images
+### 4. About Images
 
-R Weekly always uses HTTPS. To fix mixed content warning for images that are using HTTP, ask the copyright holder of the image for permission and put an copy of the image in [rweekly/image](https://github.com/rweekly/image) repo. 
+R Weekly always uses HTTPS. To fix mixed content warning for images that are using HTTP, ask the copyright holder of the image for permission and put a copy of the image in [rweekly/image](https://github.com/rweekly/image) repo. 
 
 If an image is very big, please consider using `https://cdn.jsdelivr.net/gh/rweekly/image/.....`. For example,  `https://cdn.jsdelivr.net/gh/rweekly/image/2019/ggplot2-flipbook.gif`
 
-### 4. Update Website Cache
+### 5. Update Website Cache
 
 Talk to rbot, use direct message or @rbot in the channel
 
 use `update-cache https://rweekly.org/` will update the home page cache
 use `update-cache https://rweekly.org/draft.html` will update the draft cache
 
-`cmd + shift + R` to refresh web page and it may take same minutes to update.
+`cmd + shift + R` to refresh web page and it may take some minutes to update.
