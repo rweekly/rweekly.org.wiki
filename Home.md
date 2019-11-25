@@ -40,6 +40,11 @@ The draft post will be frozen on Sunday according to GMT+00:00, and the new item
 
 Use https://validator.w3.org/checklink to check dead links. Release the frozen post as weekly update every Monday according to GMT+00:00.
 
+You can release the new post on Sunday. Set the date in the file name to the one that you release the new post. If you release it on Sunday, set the date to Sunday. 
+
+If you release the post on Sunday but set the date to Monday, it will not render on Sunday. You will need to trigger a build with a new commit on Monday.
+
+
 ## Images
 
 Don't put images in the main repo, and this rule will keep the main repo size small and easy to clone.
