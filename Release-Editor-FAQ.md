@@ -41,6 +41,12 @@ image: https://rweekly.org/public/facebook.png
 
 Just change `YYYY-NN TITLE`
 
+Go to rbot on slack and ask to update cache 
+
+```
+update-cache https://rweekly.org/
+```
+
 #### Release a new draft 
 
 - copy and rename [for-editor-only-draft.txt](https://github.com/rweekly/rweekly.org/blob/gh-pages/for-editor-only-draft.txt) to draft.md 
