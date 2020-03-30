@@ -1,5 +1,9 @@
 ## Tasks
 
+Schedule	
+
+https://docs.google.com/spreadsheets/d/1rc1klvh0915mCTKigen7XocTfkuzBKw7L03GsbocULw/edit?usp=sharing
+
 ### Step by step 
 
 #### Step 1: aggregate links to draft
