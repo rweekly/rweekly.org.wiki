@@ -34,7 +34,7 @@ same as `rbot update-cache`
 
 https://space.rweekly.org/#/feed
 
-## 6. Disable R Weekly Live Links (WIP)
+## 6. Disable R Weekly Live Links
 
 https://space.rweekly.org/#/link
 
