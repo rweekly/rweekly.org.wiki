@@ -4,17 +4,25 @@ Schedule
 
 https://docs.google.com/spreadsheets/d/1rc1klvh0915mCTKigen7XocTfkuzBKw7L03GsbocULw/edit?usp=sharing
 
+R Weekly Team Space will replace `rbot` for several task 
+
+https://github.com/rweekly/rweekly.org/wiki/R-Weekly-Team-Space-Guide
+
 ### Step by step 
 
 #### Step 1: aggregate links to draft
 
 + Create a draft with links gathered from GitHub PRs, R Weekly Live (see **@rbot** notes below), Slack #links-api channel posts, Twitter, Reddit, and other sources
 
+https://github.com/rweekly/rweekly.org/wiki/R-Weekly-Team-Space-Guide#1-draft
+
 > This can be done on Friday or early on Saturday.
 
 #### Step 2: highlight
 
 + Post a highlight poll in the #highlight Slack channel using the shiny app at https://github.com/rweekly/rweekly.highlights (you choose the 10 links for the poll).
+
+https://github.com/rweekly/rweekly.org/wiki/R-Weekly-Team-Space-Guide#3-highlight
 
 > This can be done on Friday or early on Saturday.
 
@@ -47,6 +55,8 @@ Just change `YYYY-NN TITLE`
 
 Go to rbot on slack and ask to update cache 
 
+https://github.com/rweekly/rweekly.org/wiki/R-Weekly-Team-Space-Guide#4-update-cache
+
 ```
 update-cache https://rweekly.org/
 ```
@@ -60,6 +70,8 @@ __Be careful to migrate "upcoming event" to the new draft__ (if still in the tim
 ## Related Tools
 
 ### 1. Generate Links from R Weekly Live
+
+https://github.com/rweekly/rweekly.org/wiki/R-Weekly-Team-Space-Guide#1-draft
 
 talk to @rbot
 
@@ -77,6 +89,8 @@ With [this script](https://github.com/rweekly/rweekly.org/blob/gh-pages/scripts/
 
 https://github.com/rweekly/rweekly.highlights
 
+https://github.com/rweekly/rweekly.org/wiki/R-Weekly-Team-Space-Guide#3-highlight
+
 ### 4. About Images
 
 R Weekly always uses HTTPS. To fix mixed content warning for images that are using HTTP, ask the copyright holder of the image for permission and put a copy of the image in [rweekly/image](https://github.com/rweekly/image) repo. 
@@ -84,6 +98,8 @@ R Weekly always uses HTTPS. To fix mixed content warning for images that are usi
 If an image is very big, please consider using `https://cdn.jsdelivr.net/gh/rweekly/image/.....`. For example,  `https://cdn.jsdelivr.net/gh/rweekly/image/2019/ggplot2-flipbook.gif`
 
 ### 5. Update Website Cache
+
+https://github.com/rweekly/rweekly.org/wiki/R-Weekly-Team-Space-Guide#4-update-cache
 
 Talk to rbot, use direct message or @rbot in the channel
 
