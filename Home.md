@@ -1,3 +1,11 @@
+## News
+
+**2020-04**
+
++ https://github.com/ColinFay/mdlinks - 
+A Google Chrome extension to create Markdown links for the current page
+
+
 ## Some Links
 
 Join: https://docs.google.com/forms/d/1WdCjXvWJ1tDSlZNJAroGWCWcqqDjRMAF2VNnZCfn14g/viewform
