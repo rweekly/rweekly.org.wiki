@@ -4,7 +4,7 @@
 
 + https://github.com/ColinFay/mdlinks - 
 A Google Chrome extension to create Markdown links for the current page
-
++ [find_duplicates](https://github.com/rweekly/rweekly.org/blob/gh-pages/scripts/find_duplicates.R) -  Draft Links De-duplication
 
 ## Some Links
 
