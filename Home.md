@@ -42,7 +42,10 @@ Doing is better than talking. If you find a bug which is easy to fix, just click
 
 ## Freeze
 
-The draft post will be frozen on Sunday according to GMT+00:00, and the new items will be added to a new draft post. Editors of R Weekly can read and find bugs in the frozen post, which will be release on the next day.
+The draft post will be frozen during the weekend at sometime when the release editor think it is necessary.
+
+And the new items from pull requests may be added to another draft post for the next week.
+
 
 ## Release
 
