@@ -60,7 +60,7 @@ If you release the post on Sunday but set the date to Monday, it will not render
 
 Don't put images in the main repo, and this rule will keep the main repo size small and easy to clone.
 
-R Weekly always uses HTTPS. To fix mixed content warning for images that are using HTTP, so we can put an copy of the image in [rweekly/image](https://github.com/rweekly/image) repo. 
+R Weekly always uses HTTPS. We can put an copy of the image in [rweekly/image](https://github.com/rweekly/image) repo to the fix mixed content warning for images that are using HTTP. 
 
 If the image is not from a blog post, for example, images from books. Or the blog author does not want the images to be displayed on the website, then we can ask the copyright holder of the image for permission or remove the image from R Weekly. This is a very rare case. In most cases, just upload the image to the repo.
 
