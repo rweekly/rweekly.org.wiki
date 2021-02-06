@@ -40,5 +40,10 @@ https://space.rweekly.org/#/link
 
 Disable a link and then it will not display in the https://live.rweekly.org and will not be included in generated draft.
 
+## 7. Resize Images
+
+This uses `upload_image` script in the `rweekly.tools` to resize images before adding them to the issue.
+
+
 
 
