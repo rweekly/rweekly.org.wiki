@@ -66,6 +66,8 @@ If the image is not from a blog post, for example, images from books. Or the blo
 
 If an image is very big, please consider using `https://cdn.jsdelivr.net/gh/rweekly/image/.....`. For example,  `https://cdn.jsdelivr.net/gh/rweekly/image/2019/ggplot2-flipbook.gif`
 
+In the `rweekly.tools`, there is a script to help to resize images, called `upload_image.R`. The same tool is also added to R Weekly Team Space.
+
 ## Highlight
 
 + Each weekly contains at most 3 highlight posts. When there are special events, eg. UseR!, we can have more highlight posts.
