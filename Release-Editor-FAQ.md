@@ -85,6 +85,8 @@ live-range-md 2018-12-22 2018-12-31
 
 With [this script](https://github.com/rweekly/rweekly.org/blob/gh-pages/scripts/process_versions.R) sourced you can highlight a set of items including CRAN links then run `process_versions()` in an RStudio console to assess which items are new to CRAN (only have one version) or have been updated (have more than one version). The result is printed to the console and can be copied back to the appropriate section. Links in the original copied text will not be removed.
 
+Alternatively, [this script](https://github.com/rweekly/rweekly.org/blob/gh-pages/scripts/cranberries.R) will provide new or updated CRAN packages as markdown text for you via `process_cranberries()`. See the script for an example of how to use the function. The function will also provide [diffify](https://diffify.com/) links for updated packages.
+
 ### 3. Generate R Weekly Highlights Poll
 
 https://github.com/rweekly/rweekly.highlights
