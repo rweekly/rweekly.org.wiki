@@ -1,5 +1,8 @@
 ## News
 
+**2022-06**
++ [process_cranberries()](https://github.com/rweekly/rweekly.org/blob/gh-pages/scripts/cranberries.R) - added to wiki and updated to include diffify links in markdown text for updated CRAN packages
+
 **2020-04**
 
 + https://github.com/ColinFay/mdlinks - 
